@@ -27,6 +27,17 @@ Open Power BI fileUse Slicers to filter by State, Sub-Category, YearView KPIs an
 
 📚 Key Learning
 
+<img width="1151" height="742" alt="image" src="https://github.com/user-attachments/assets/65b6c9f0-a24b-4f9e-be31-0fddd5b616fa" />
+
+
+
+
+
+
+
+
+
+
 
 
 
