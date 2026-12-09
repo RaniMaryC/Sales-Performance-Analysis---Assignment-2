@@ -5,4 +5,4 @@ Top Row: KPI Cards - Total Sales, Sum of Target, Minimum Target
 Middle Row: Scatter, Treemap, Funnel
 Bottom Row: Area Chart, Donut, Bar Chart
 Slicers: State, Sub-Category, Year (Button Slicer)How to Use:Open Power BI fileUse slicers to filter by State, Sub-Category, YearView KPIs and charts for insights
-<img width="1151" height="742" alt="image" src="https://github.com/user-attachments/assets/1dc7ddf9-2b56-446a-a8b4-c21e60de4ade" />
+
